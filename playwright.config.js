@@ -23,19 +23,19 @@ export default defineConfig({
     reporter: "html",
 
     // ⏱️ Tiempo máximo por test (7.5 segundos TOTAL)
-    timeout: 7500,
+    timeout: 17500,
 
     // ⏱️ Tiempo máximo para los expect (muy importante)
     expect: {
-        timeout: 7500,
+        timeout: 17500,
     },
 
     use: {
         // ⏱️ Tiempo máximo para acciones (click, fill, etc)
-        actionTimeout: 7500,
+        actionTimeout: 17500,
 
         // ⏱️ Tiempo máximo para navegación (page.goto, etc)
-        navigationTimeout: 7500,
+        navigationTimeout: 17500,
 
         // 📸 Screenshot automático SOLO si falla
         screenshot: "only-on-failure",

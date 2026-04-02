@@ -17,9 +17,10 @@ test.describe("Aserciones de atributos", () => {
     })
 
     test("Verificar redirección de elemento Selenium - 2", async ({page}) => {
+
         await page.goto("https://the-internet.herokuapp.com/");
         const seleniumLink2 = page.getByRole("link", {name : "Elemental Selenium", exact : true });
-        await expect(seleniumLink2).toHaveAttribute("href", { name: "http://elementalselenium.com/", exact : true });
+        await expect(seleniumLink2).toHaveAttribute("href", "http://elementalselenium.com/");
         await expect(seleniumLink2).toHaveAttribute("target", { name : "_blank" , exact : true })
     })
 })
