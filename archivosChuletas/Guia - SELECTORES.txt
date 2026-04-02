@@ -1,0 +1,41 @@
+
+🚀 PLAYWRIGHT SELECTORS: LA JERARQUÍA DE ORO
+
+1. [ EL ESTÁNDAR ] - getByRole()
+Uso: Elementos con función clara (button, link, heading, checkbox).
+Ejemplo: page.getByRole('button', { name: 'Login' })
+
+
+
+
+2. [ FORMULARIOS ] - getByLabel()
+Uso: Inputs que tienen un texto (label) asociado.
+Ejemplo: page.getByLabel('Usuario').fill('admin')
+
+
+3. [ EL PACTO QA-DEV ] - getByTestId()
+Uso: Cuando el HTML tiene data-testid="valor".
+Ejemplo: page.getByTestId('boton-guardar').click()
+
+
+4. [ CONTENIDO VISIBLE ] - getByText()
+Uso: Para validar mensajes o párrafos específicos.
+Ejemplo: expect(page.getByText('Error de red')).toBeVisible()
+
+
+5. [ AYUDA VISUAL ] - getByPlaceholder()
+Uso: Inputs que solo tienen texto gris adentro.
+Ejemplo: page.getByPlaceholder('Buscar...')
+
+
+6. [ ÚLTIMO RECURSO ] - locator()
+Uso: IDs (#) o Clases (.). Úsalo si no hay nada de lo anterior.
+Ejemplo: page.locator('#id-unico')
+
+
+🛠️ FILTROS DE POSICIÓN (Complementos)
+.first() -> El primero de la lista.
+
+.last() -> El último de la lista.
+
+.nth(n) -> El número "n" (empezando desde 0).

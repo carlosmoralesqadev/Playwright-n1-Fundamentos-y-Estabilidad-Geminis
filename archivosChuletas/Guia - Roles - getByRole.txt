@@ -1,0 +1,31 @@
+📘 DICCIONARIO DE ROLES (Playwright getByRole)
+[ ETAPAS DE TEXTO ]
+HTML: <h1> a <h6>      --> ROLE: 'heading'
+Ejemplo: page.getByRole('heading', { name: 'Título', level: 1 })
+
+[ ELEMENTOS INTERACTIVOS ]
+HTML: <button>          --> ROLE: 'button'
+HTML: <a href="...">    --> ROLE: 'link'
+HTML: <input type="ch"> --> ROLE: 'checkbox'
+HTML: <input type="ra"> --> ROLE: 'radio'
+HTML: <select>          --> ROLE: 'combobox'
+
+[ FORMULARIOS E INPUTS ]
+HTML: <input type="te"> --> ROLE: 'textbox'
+HTML: <textarea>        --> ROLE: 'textbox'
+HTML: <form>            --> ROLE: 'form'
+
+[ ESTRUCTURA Y MULTIMEDIA ]
+HTML: <img>             --> ROLE: 'img'
+HTML: <ul> o <ol>       --> ROLE: 'list'
+HTML: <li>              --> ROLE: 'listitem'
+HTML: <table>           --> ROLE: 'table'
+
+💡 NOTA DE ORO:
+Si el elemento no tiene uno de estos roles (como un <div> o un <span>), Playwright recomienda usar:
+
+getByText('texto')
+
+getByTestId('id')
+
+locator('.clase')
